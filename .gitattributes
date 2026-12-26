@@ -1,0 +1,7 @@
+*.sh text eol=lf
+*.tidal binary
+*.t3mp binary
+*.dll binary
+*.zip binary
+*.zst binary
+*.a binary

@@ -1,0 +1,13 @@
+[package]
+name = "tidal-surface"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = { version = "0.31", default-features = false, features = ["wgpu", "default_fonts"] }
+
+wgpu = { version = "24", default-features = false, features = ["dx12", "metal", "wgsl"] }
+
+
+
+

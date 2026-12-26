@@ -1,0 +1,16 @@
+[package]
+name = "tidal-unified"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = { version = "0.31", default-features = false, features = ["wgpu", "default_fonts"] }
+
+wgpu = { version = "24", default-features = false, features = ["dx12", "metal", "wgsl"] }
+
+
+
+crc32fast="1"
+windows-sys={version="0.59", features=["Win32_Foundation","Win32_UI_Controls_Dialogs","Win32_UI_Input_KeyboardAndMouse"]}
+
+

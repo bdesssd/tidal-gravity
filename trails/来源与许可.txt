@@ -1,0 +1,22 @@
+初始条件
+Ivan Hristov, Radoslava Hristova, Veljko Dmitrašinović, Kiyotaka Tanikawa.
+Three-body periodic collisionless equal-mass free-fall orbits revisited. Celestial Mechanics and Dynamical Astronomy 136, 7 (2024).
+https://arxiv.org/abs/2308.16159
+https://doi.org/10.1007/s10569-023-10177-w
+作者数据库 https://db2.fmi.uni-sofia.bg/3bodyfree/
+原始数表 https://db2.fmi.uni-sofia.bg/3bodyfree/sol_80.txt
+原表 SHA-256 81dc1b70828fd5960dec57f64ac88f7945fa5c8eddf1cfb6ea33b3475c55373c
+orbits.txt 仅摘取上一批选定的 50 行数值。列为本地序号、源表行号、x1、y1、原始周期 T、尺度不变周期 T*。程序 H 编号指源表行号。未在作者数据页看到对数表单独声明的开放许可证。保留作者署名和来源，未使用作者图像或代码，也不将论文条款推定为整套数据库的授权。
+
+任意精度数学库
+运行包采用可替换的动态链接库。MPFR 4.2.2 与 GMP 6.3.0 按 GNU LGPL v3 或更高版本使用，许可全文见 assets/COPYING.LESSER 和 assets/COPYING。可替换为兼容的修改版 DLL，允许为调试此类修改进行必要的逆向工程。对应 MSYS2 源包及构建脚本附在 sources 文件夹。
+https://www.mpfr.org/
+https://gmplib.org/
+https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-mpfr-4.2.2-5-any.pkg.tar.zst
+SHA-256 43C77B27B9C5942A3D5BE27FEB0366F43DC0A78B4FB01072E09B471F6BF7B285
+https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-gmp-6.3.0-3-any.pkg.tar.zst
+SHA-256 5A179A5338DEDB2CF75BB231FDAFEA22B3305699CFA041BACCB75A7247370665
+https://repo.msys2.org/mingw/sources/mingw-w64-mpfr-4.2.2-5.src.tar.zst
+https://repo.msys2.org/mingw/sources/mingw-w64-gmp-6.3.0-3.src.tar.zst
+libgcc_s_seh-1.dll 和 libwinpthread-1.dll 来自本机 CLion 2026.1.2 附带 MinGW。许可见 assets/gcc 与 assets/winpthreads（含 GCC Runtime Library Exception）。
+中文字体为 Noto Sans CJK 子集，SIL OFL 1.1，见 assets/OFL.txt。Rust 图形界面使用 eframe、egui、wgpu。依赖版本参见源码包 Cargo.lock。
